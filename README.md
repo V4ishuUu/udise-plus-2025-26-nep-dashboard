@@ -2,7 +2,7 @@
 
 Interactive data dashboard analysing India’s school education system under the **NEP 2020 (5+3+3+4)** structure using the official UDISE+ 2025–26 Report.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/V4ishuUu/udise-plus-2025-26-nep-dashboard/blob/main/UDISE_Plus_2025_26_NEP_Dashboard.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/V4ishuUu/udise-plus-2025-26-nep-dashboard/blob/main/UDISE%2B_2025%E2%80%9326_NEP_Structure_Analytics_Dashboard.ipynb)
 
 ---
 
